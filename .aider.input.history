@@ -1,0 +1,43 @@
+
+# 2026-12-26 12:24:32.007851
++n
+
+# 2026-12-26 12:35:28.859250
++**You are only permitted to create, read, and modify files inside `/mnt/d/dsh-work/rust_pv`. You must never read, edit, refactor, or suggest changes to anything inside `/mnt/d/dsh-work/partyvault`. That directory is a frozen golden reference and must remain completely untouched.**
+
+# 2026-12-26 12:55:57.691978
++**“Open `tests/differential_crypto.rs`. Create a new test called `test_ed25519_differential`.
++
++The test must sign the exact message:
++`LEI|5493001KJTIIGC8Y1R12|Herausgebergemeinschaft`
++
++Then assert that the produced Ed25519 signature hex string matches this exact golden reference:
++`eea6231ae1eae6b4b60d5e5c113fab463b9f9fc28bd0617756dd5616cb92a1c6c9d558c37aa3d588c624bb88ed2be4ec21422f474c6b622c707c433261cc4707`
++
++Do NOT change anything else. Only create this new differential test.”**
+
+# 2026-12-26 13:10:03.436729
++n
+
+# 2026-12-26 13:10:35.639430
++y
+
+# 2026-12-26 13:10:35.652588
++/run cargo test -- --nocapture test_ed25519_differential
+
+# 2026-12-26 13:10:35.655221
++/run cargo test -- --nocapture test_ed25519_differential
+
+# 2026-12-26 13:12:33.975826
++y
+
+# 2026-12-26 13:25:44.343461
++**“Open `/mnt/d/dsh-work/rust_pv/tests/differential_crypto.rs`. Write the skeleton for `test_ed25519_differential`.
++
++The test message is:
++`LEI|5493001KJTIIGC8Y1R12|Herausgebergemeinschaft`
++
++The expected golden signature is:
++`eea6231ae1eae6b4b60d5e5c113fab463b9f9fc28bd0617756dd5616cb92a1c6c9d558c37aa3d588c624bb88ed2be4ec21422f474c6b622c707c433261cc4707`
++
++Use the placeholder string `"PASTE-YOUR-LOCAL-SEED-HERE"` for the seed. Add the warning comment. Do NOT invent any actual seed value. Do NOT touch any other files.”**
